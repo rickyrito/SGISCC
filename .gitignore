@@ -26,3 +26,10 @@ Thumbs.db
 
 # Arquivos temporários de Ferramentas de IA
 .claude/
+
+# Bases de dados Access e dados reais do SCC (NUNCA subir para o GitHub)
+*.accdb
+*.mdb
+*.laccdb
+*.ldb
+dados/
